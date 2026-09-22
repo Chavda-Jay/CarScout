@@ -1,6 +1,6 @@
 import React from "react";
 import { useForm } from "react-hook-form";
-import axios from "axios";
+import API from "../api/Api";
 import { Link, useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 
@@ -29,7 +29,7 @@ const Signup = () => {
 
 const submitHandler = async (data) => {
   try {
-    const res = await axios.post("http://localhost:3800/user/register", data);
+    const res = await API.post("/user/register", data);
 
     if (res.status === 200 || res.status === 201) {
       toast.success("User Registered Successfully");

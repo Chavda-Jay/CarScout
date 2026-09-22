@@ -1,7 +1,7 @@
 const express = require("express")
 const app = express()
 const cors = require("cors")
-require("dotenv").config() //load env file... using process
+require("dotenv").config() //load env file... using process (reloaded 4)
 
 app.use(express.json())
 app.use(cors()) //allow all requests
